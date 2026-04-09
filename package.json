@@ -1,0 +1,27 @@
+{
+  "name": "fsw111-final-exam",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000f\u0000s\u0000w\u00001\u00001\u00001\u0000-\u0000f\u0000i\u0000n\u0000a\u0000l\u0000-\u0000e\u0000x\u0000a\u0000m\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node health.test.js",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iserte/fsw111-final-exam.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/iserte/fsw111-final-exam/issues"
+  },
+  "homepage": "https://github.com/iserte/fsw111-final-exam#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.2.0"
+  }
+}
